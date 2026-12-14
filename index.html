@@ -231,8 +231,10 @@
         <label>Email<input type="email" name="email" required autocomplete="email"></label>
         <label>Market
           <select name="market">
-            <option>BTC</option><option>ETH</option><option>Other crypto</option>
-            <option>Equities</option><option>FX</option><option>Futures</option><option>Other</option>
+            <option>BTC / ETH</option><option>Other crypto</option>
+            <option>US stock or ETF (NYSE/Nasdaq)</option><option>Penny stock (sub-$5)</option>
+            <option>Stock index (e.g. Dow Jones)</option>
+            <option>FX</option><option>Futures</option><option>Other</option>
           </select>
         </label>
       </div>
@@ -255,7 +257,7 @@
     <details class="faq-item"><summary>What do you need from me?</summary><p>To start: the essentials in the short form above. After payment you complete the full technical intake — precise rules, entry/exit conditions, stops, sizing. A strategy file (Pine Script, Python) helps but a precise written specification is enough.</p></details>
     <details class="faq-item"><summary>Is my strategy kept confidential?</summary><p>Yes. Submissions are used solely to perform the analysis you ordered and are never shared, resold, or traded against.</p></details>
     <details class="faq-item"><summary>How long does a report take?</summary><p>Typically 3–5 business days per strategy, depending on data availability for your market and timeframe.</p></details>
-    <details class="faq-item"><summary>What markets do you cover?</summary><p>BTC and ETH are covered natively with two independent data providers. Other liquid crypto pairs, equities, FX and futures can be accommodated subject to data availability — ask before ordering if unsure.</p></details>
+    <details class="faq-item"><summary>What markets do you cover?</summary><p>BTC and ETH on 4-hour and daily bars, plus US equities natively on daily bars — NYSE and Nasdaq names, Dow Jones components and other indices, ETFs and sub-$5 penny stocks. Equity strategies are tested on daily data because stocks trade in sessions, not around the clock; penny-stock tests use wide-spread, high-slippage cost assumptions. FX and futures can be accommodated subject to data availability — ask before ordering if unsure.</p></details>
   </div>
 </section>
 

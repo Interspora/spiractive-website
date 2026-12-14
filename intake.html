@@ -35,13 +35,15 @@
       </div>
       <div class="form-row">
         <label>Strategy name<input type="text" name="strategy_name" required></label>
-        <label>Trading venue<input type="text" name="venue" placeholder="e.g. Coinbase, Binance, IBKR"></label>
+        <label>Trading venue<input type="text" name="venue" placeholder="e.g. Coinbase, Robinhood, IBKR"></label>
       </div>
       <div class="form-row">
         <label>Market
           <select name="market">
-            <option>BTC</option><option>ETH</option><option>Other crypto</option>
-            <option>Equities</option><option>FX</option><option>Futures</option><option>Other</option>
+            <option>BTC / ETH</option><option>Other crypto</option>
+            <option>US stock or ETF (NYSE/Nasdaq)</option><option>Penny stock (sub-$5)</option>
+            <option>Stock index (e.g. Dow Jones)</option>
+            <option>FX</option><option>Futures</option><option>Other</option>
           </select>
         </label>
         <label>Timeframe

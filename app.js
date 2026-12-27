@@ -85,7 +85,8 @@
             }
           });
       } else {
-        var subject = "Strategy intake — " + (data.get("strategy_name") || data.get("name") || "new client");
+        var kind = form.getAttribute("data-intake-kind") === "discretionary" ? "Discretionary research enquiry" : "Strategy intake";
+        var subject = kind + " — " + (data.get("strategy_name") || data.get("name") || "new client");
         window.location.href = "mailto:" + INTAKE_EMAIL +
           "?subject=" + encodeURIComponent(subject) +
           "&body=" + encodeURIComponent(body);

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discretionary Trading &amp; Execution Intelligence — SPIRACTIVE</title>
+<meta name="description" content="Historical trading performance diagnostics for discretionary traders, scalpers and tape readers. Broker execution reconstruction and separately scoped market-data research.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html">SPIRACTIVE<span>Trading Intelligence</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Overview</a>
+      <a href="#analysis">Analysis</a>
+      <a href="#data">Data requirements</a>
+      <a href="index.html#pricing">Systematic audits</a>
+      <a class="nav-cta" href="#request">Request review</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Execution intelligence · Discretionary research</p>
+    <h1>When the market changes,<br>has your edge changed?</h1>
+    <p class="hero-sub">An evidence-led review for discretionary traders, scalpers and tape readers. Examine historical executions and realized results without turning your trading intuition into coded rules.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#request">REQUEST A SCOPED AUDIT</a>
+      <a class="btn btn-ghost" href="#data">WHAT WE NEED</a>
+    </div>
+    <p class="trust-line">No brokerage login access &nbsp;•&nbsp; No order placement &nbsp;•&nbsp; No custody of funds</p>
+    <p class="hero-note">Research pilot · Individual scope and quote · Historical analysis only.</p>
+  </div>
+</section>
+<section class="section" id="analysis">
+  <div class="wrap">
+    <h2>Start with actual executions</h2>
+    <p class="lede">The first research review focuses on what can be reconstructed from your historical broker records. Advanced analyses are scoped only when suitable data is available.</p>
+    <div class="grid-3">
+      <article class="card"><h3>Trade reconstruction</h3><p>Match entries, exits, partial fills and long or short positions from timestamped executions, with commissions and fees.</p></article>
+      <article class="card"><h3>Realized performance</h3><p>Review net realized results, winning and losing trade segments, costs and holding periods. Open positions are reported separately.</p></article>
+      <article class="card"><h3>Performance over time</h3><p>Compare historical periods and investigate changes in the distribution of trading outcomes. Seasonal comparisons require sufficient history.</p></article>
+    </div>
+    <div class="section-cta">
+      <h2>Extended research — subject to data</h2>
+      <p class="research-note">For fast-moving, low-priced equities, market data resolution matters more than a daily chart. An extended review requires suitable quotes, trades or order-book history for the instruments and times being studied.</p>
+      <div class="grid-3">
+        <article class="card"><p class="service-label">DATA-DEPENDENT</p><h3>Execution quality</h3><p>Compare fill prices with suitably synchronized reference quotes; investigate effective spread, adverse movement and execution friction where timestamps permit.</p></article>
+        <article class="card"><p class="service-label">DATA-DEPENDENT</p><h3>Tape &amp; market depth</h3><p>Scope a study of displayed liquidity, quote changes and market depth when licensed historical data is available. A daily bar cannot reconstruct the tape.</p></article>
+        <article class="card"><p class="service-label">DATA-DEPENDENT</p><h3>Regimes &amp; opportunity</h3><p>Compare market activity, spreads and volatility across sessions and periods; distinguish observations from hypotheses about declining performance.</p></article>
+      </div>
+      <p class="research-note">An execution record alone cannot establish why a price changed, what a trader saw at a particular instant, or the intentions of market participants. We do not infer manipulation from quote cancellations alone.</p>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="data">
+  <div class="wrap">
+    <h2>What to have available</h2>
+    <div class="service-grid">
+      <article class="card"><h3>Core broker export</h3><ul class="checklist"><li>Instrument or symbol</li><li>Buy/sell side</li><li>Fill date and time, including time zone</li><li>Quantity and execution price</li><li>Commissions and fees</li><li>Opening positions or complete earlier history</li></ul></article>
+      <article class="card"><h3>Additional context, if available</h3><ul class="checklist"><li>Order IDs and submission timestamps</li><li>Order modifications and cancellations</li><li>Trading journal or setup labels</li><li>Representative trade examples</li><li>Historical best quotes or Time &amp; Sales</li><li>Level 2 or order-event data</li></ul></article>
+    </div>
+    <p class="research-note">US listed stocks, penny stocks and other instruments are considered according to the broker export, market venue, currency and instrument conventions. OTC equities, derivatives, FX and crypto require a data and scope check before acceptance.</p>
+    <p class="research-note"><strong>Do not send passwords, API keys, account numbers or complete statements through this form.</strong> We will arrange a suitable transfer process for an appropriately redacted execution file if the review proceeds.</p>
+  </div>
+</section>
+<section class="section" id="request">
+  <div class="wrap">
+    <h2>Request a discretionary trading review</h2>
+    <p class="lede">Tell us about your trading style and what has changed. We will confirm feasibility, data requirements, scope and pricing before starting an engagement.</p>
+    <form class="intake-form" id="discretionaryIntake" data-intake-form data-intake-kind="discretionary" data-form-endpoint="" novalidate>
+      <div class="form-row">
+        <label>Name<input type="text" name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      </div>
+      <div class="form-row">
+        <label>Broker / platform<input type="text" name="platform" required placeholder="Platform or broker name only"></label>
+        <label>Market<select name="market" required><option value="">Select market</option><option>US listed stocks / ETFs</option><option>Sub-$1 listed stocks</option><option>OTC equities</option><option>Crypto</option><option>FX / futures / options</option><option>Other</option></select></label>
+      </div>
+      <div class="form-row">
+        <label>Trading style<select name="trading_style" required><option value="">Select style</option><option>Hyper-scalping / tape reading</option><option>Discretionary day trading</option><option>Momentum / price action</option><option>Swing trading</option><option>Other</option></select></label>
+        <label>Available history<input type="text" name="history" placeholder="e.g. 2024–2026, CSV exports"></label>
+      </div>
+      <label>What has changed? What would you like examined?<textarea name="description" rows="5" required placeholder="Describe your trading approach and the performance or execution questions. Please omit credentials and account identifiers."></textarea></label>
+      <fieldset class="form-fieldset">
+        <legend>What records can you access?</legend>
+        <label class="check"><input type="checkbox" name="objective" value="executions"> Executions CSV / trade log</label>
+        <label class="check"><input type="checkbox" name="objective" value="order-history"> Order submission / cancellations</label>
+        <label class="check"><input type="checkbox" name="objective" value="tape"> Time &amp; Sales / quotes</label>
+        <label class="check"><input type="checkbox" name="objective" value="depth"> Level 2 / depth</label>
+        <label class="check"><input type="checkbox" name="objective" value="journal"> Trading journal</label>
+      </fieldset>
+      <label class="check check-auth"><input type="checkbox" name="authorization" required> I am authorized to discuss the records and understand this is an enquiry for historical research, not trading advice.</label>
+      <button class="btn btn-primary" type="submit">PREPARE ENQUIRY EMAIL</button>
+      <p class="form-note" data-form-note>Opens your email application. No files are uploaded and no payment is collected here.</p>
+    </form>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Research, not recommendations</h2>
+    <p class="research-note">Spiractive provides historical research and analytical reporting. We do not give investment advice, predict future returns, execute orders, manage portfolios or take custody of funds. Findings depend on the completeness, coverage, accuracy and timing of the data.</p>
+    <a class="btn btn-ghost" href="index.html#pricing">VIEW SYSTEMATIC STRATEGY AUDITS</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap footer-inner">
+    <div><p class="wordmark footer-wordmark">SPIRACTIVE<span>Trading Intelligence</span></p><p class="footer-tag">Independent strategy validation and execution research.</p></div>
+    <div class="footer-contact"><p>Contact</p><a href="mailto:hello@spiractivetrade.com">hello@spiractivetrade.com</a></div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>Operated by Interspora Investments LLC · Historical research only · No investment advice · No custody of funds</p>
+    <p><a href="terms.html" style="color:#9aa3af">Terms of Service</a> · <a href="privacy.html" style="color:#9aa3af">Privacy Policy</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
